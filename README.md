@@ -6,7 +6,6 @@ Python automation script using `undetected-chromedriver` and Chrome DevTools Pro
 
 - `domChange.py` — Main script that initializes `undetected_chromedriver`, injects the CDP network interceptor and DOM observer, and logs captured API previews to `datacamp_logs.txt`.
 - `requirements.txt` — Python dependencies.
-- `Backup/` — Previous script versions kept for reference.
 
 ## Setup & Usage
 

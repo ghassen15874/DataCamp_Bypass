@@ -19,6 +19,9 @@ chrome_profile_ph/
 datacamp_logs.txt
 *.log
 
+# Local backups
+Backup/
+
 # Distribution / packaging
 build/
 dist/
